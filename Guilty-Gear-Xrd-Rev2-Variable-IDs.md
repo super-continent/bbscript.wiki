@@ -4,6 +4,7 @@ In BBScript, you will often see `(NEXT_ARG_IS_VAR)` which indicates that the val
 
 | ID | Corresponding Data          |
 |----|-----------------------------|
+|8   |Character Y Velocity         |
 |25  |Character Resource Amount    |
 |35  |Relative Y offset of Opponent|
 |106 |Distance from opponent       |
